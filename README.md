@@ -46,6 +46,6 @@ bun run build   # dist/lotgrep (ejecutable) y dist/web
 ## datos
 
 - **rtve**: ficheros de Europa Press que usa el comprobador de RTVE. se leen directamente desde su servidor; este repositorio no guarda ni redistribuye resultados.
-- **selae**: servicios web de Loterías y Apuestas del Estado, solo desde la CLI.
+- **selae**: servicios web de Loterías y Apuestas del Estado, solo desde la CLI. experimental: su protección contra bots suele rechazar clientes automáticos (HTTP 403) y no se ha podido probar con respuestas reales.
 
 los importes son brutos y por décimo de 20 €. los resultados no tienen valor oficial: comprueba siempre tu décimo en [Loterías y Apuestas del Estado](https://www.loteriasyapuestas.es).
