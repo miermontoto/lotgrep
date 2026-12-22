@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title data-i18n="web.title"></title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header>
+      <h1 data-i18n="web.title"></h1>
+      <p data-i18n="web.tagline"></p>
+      <p id="status" role="status" data-i18n="web.loading"></p>
+    </header>
+    <main>
+      <form id="filters">
+        <label class="search">
+          <span data-i18n="web.pattern"></span>
+          <input name="pattern" inputmode="text" autocomplete="off" spellcheck="false" maxlength="12" placeholder="00000" autofocus aria-describedby="hint">
+        </label>
+        <p id="hint" data-i18n="web.patternHint"></p>
+        <fieldset>
+          <legend data-i18n="web.categories"></legend>
+          <div id="categories"></div>
+        </fieldset>
+        <label class="min">
+          <span data-i18n="web.min"></span>
+          <input name="min" type="number" min="0" step="any" inputmode="numeric">
+        </label>
+        <label class="toggle">
+          <input name="derived" type="checkbox">
+          <span data-i18n="web.derived"></span>
+        </label>
+      </form>
+      <section aria-live="polite">
+        <p id="summary"></p>
+        <ol id="results"></ol>
+        <button id="more" type="button" hidden data-i18n="web.more"></button>
+      </section>
+    </main>
+    <footer>
+      <p>
+        <span data-i18n="web.disclaimer"></span>
+        <a href="https://www.loteriasyapuestas.es/es/resultados/loteria-nacional/comprobar" data-i18n="web.official"></a>.
+      </p>
+      <a href="https://github.com/miermontoto/lotgrep" data-i18n="web.code"></a>
+    </footer>
+    <script type="module" src="./app.ts"></script>
+  </body>
+</html>

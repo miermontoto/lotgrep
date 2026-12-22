@@ -1,0 +1,21 @@
+{
+  "name": "lotgrep",
+  "version": "0.1.0",
+  "description": "grep para la lotería de navidad",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "lotgrep": "src/cli.ts"
+  },
+  "scripts": {
+    "build": "bun run build:cli && bun run build:web",
+    "build:cli": "bun build src/cli.ts --compile --minify --outfile dist/lotgrep",
+    "build:web": "bun build web/index.html --outdir dist/web --minify && cp web/feed.html dist/web/",
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>feed</title>
+<!-- se carga en un iframe aislado: los scripts de terceros no tocan la página -->
+<script src="https://navidad.europapress.es/rtve/loteria-navidad/primeros.js"></script>
+<script src="https://navidad.europapress.es/rtve/loteria-navidad/pedrea.js"></script>
+<script>
+  const loaded = typeof primeros !== "undefined" && typeof pedrea !== "undefined";
+  parent.postMessage(
+    loaded ? { primeros, pedrea, updatedAt: [primerosActualizacion, pedreaActualizacion].sort().at(-1) } : null,
+    "*",
+  );
+</script>
